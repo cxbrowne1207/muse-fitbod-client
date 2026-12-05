@@ -1,0 +1,9 @@
+{
+  "client_id": "https://raw.githubusercontent.com/cxbrowne1207/muse-fitbod-client/main/client-metadata.json",
+  "client_name": "Muse",
+  "redirect_uris": ["https://agent.meta.ai/api/hatch/oauth/callback"],
+  "grant_types": ["authorization_code", "refresh_token"],
+  "response_types": ["code"],
+  "scope": "workouts:read",
+  "token_endpoint_auth_method": "none"
+}
