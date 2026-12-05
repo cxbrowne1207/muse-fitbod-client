@@ -1,5 +1,5 @@
 {
-  "client_id": "https://cdn.jsdelivr.net/gh/cxbrowne1207/muse-fitbod-client@v1/client-metadata.json",
+  "client_id": "https://raw.githack.com/cxbrowne1207/muse-fitbod-client/v2/client-metadata.json",
   "client_name": "Muse",
   "redirect_uris": ["https://agent.meta.ai/api/hatch/oauth/callback"],
   "grant_types": ["authorization_code", "refresh_token"],
